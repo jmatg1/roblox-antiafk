@@ -1,3 +1,6 @@
+wait(60)
+
+
 ---Simple Anti-Afk Script Built By Ai
 local Players = game:GetService("Players")
 local VirtualUser = game:GetService("VirtualUser")
@@ -915,3 +918,4 @@ else
 end
 
 showNotification("AFK Guardian", string.format("%s | %s | %s", platformText, methodsText, toggleHint), 8)
+setEnabled(true)
